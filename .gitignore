@@ -1,0 +1,9 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+# Empty files left by mistyped shell commands
+/mkdir
+/New-Item
+/python
